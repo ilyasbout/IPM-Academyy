@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="fr" dir="ltr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>IPM Academy V16 — Ilyas Boutamart</title>
+  <meta name="description" content="IPM Academy V16 — plateforme IPM premium, corrigée et enrichie, pour ingénieurs et techniciens agricoles au Maroc." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Amiri:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="site-header" id="top">
+    <div class="container nav-wrap">
+      <a class="brand" href="#top"><span class="brand-mark">🌿</span><span><strong>IPM Academy</strong><small data-i18n="brandSub"></small></span></a>
+      <button class="mobile-toggle" id="mobileToggle" aria-label="Open menu">☰</button>
+      <nav class="main-nav" id="mainNav">
+        <a href="#overview" data-i18n="navOverview"></a>
+        <a href="#modules" data-i18n="navModules"></a>
+        <a href="#crops" data-i18n="navCrops"></a>
+        <a href="#threats" data-i18n="navThreats"></a>
+        <a href="#diagrams" data-i18n="navDiagrams"></a>
+        <a href="#library" data-i18n="navLibrary"></a>
+        <a href="#contact" data-i18n="navContact"></a>
+      </nav>
+      <div class="header-actions">
+        <div class="lang-switch"><button data-lang="fr" class="lang-btn active">FR</button><button data-lang="en" class="lang-btn">EN</button><button data-lang="ar" class="lang-btn">ع</button></div>
+        <button class="theme-btn" id="themeBtn" data-i18n="dark"></button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero section-pad">
+      <div class="container hero-grid">
+        <div class="hero-copy reveal">
+          <span class="eyebrow" data-i18n="heroKicker"></span>
+          <h1 data-i18n="heroTitle"></h1>
+          <p class="hero-lead" data-i18n="heroText"></p>
+          <div class="hero-actions-row"><a href="#modules" class="btn btn-primary" data-i18n="start"></a><button class="btn btn-soft" id="openFirstCase" data-i18n="firstCase"></button></div>
+          <div class="profile-strip"><div class="avatar">IB</div><div><strong data-i18n="profileTitle"></strong><p data-i18n="profileRole"></p><small data-i18n="profileSpec"></small></div></div>
+        </div>
+        <div class="hero-dashboard reveal">
+          <div class="metric"><strong>20</strong><span data-i18n="modules"></span></div><div class="metric"><strong>3</strong><span data-i18n="languages"></span></div><div class="metric"><strong>100</strong><span data-i18n="links"></span></div><div class="metric"><strong>12</strong><span data-i18n="crops"></span></div>
+          <div class="hero-illustration ipm-cycle-mini"><span>Observer</span><span>Diagnostiquer</span><span>Décider</span><span>Agir</span><span>Évaluer</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="overview" class="section-pad">
+      <div class="container split-card reveal">
+        <div><span class="section-label">V16 — Engineer-ready content</span><h2 data-i18n="overviewTitle"></h2><p data-i18n="overviewText"></p><div class="note"><strong data-i18n="warning"></strong><p data-i18n="warningText"></p></div></div>
+        <div class="overview-cards"><article><span>01</span><strong>Modules qui s’ouvrent</strong><p>Correction du bug modalContent/moduleContent et gestion JS plus robuste.</p></article><article><span>02</span><strong>Cours détaillés</strong><p>Chaque module contient cours, lecture ingénieur, méthode terrain, cas Maroc, erreurs et quiz.</p></article><article><span>03</span><strong>LinkedIn ready</strong><p>Chaque module contient un angle de publication professionnel court et exploitable.</p></article></div>
+      </div>
+    </section>
+
+    <section id="modules" class="section-pad">
+      <div class="container"><div class="section-head reveal"><span class="section-label">Professional academy path</span><h2 data-i18n="modules"></h2><div class="progress-box"><span data-i18n="progress"></span><strong id="progressText">0/20</strong><div class="progress-bar"><span id="progressFill"></span></div></div></div>
+        <div class="academy-controls reveal"><input id="searchInput" class="search-input" type="search" /><select id="cropFilter"></select><select id="pestFilter"></select><select id="diseaseFilter"></select><button id="resetProgress" class="btn btn-outline" data-i18n="reset"></button></div>
+        <div id="modulesGrid" class="cards-grid module-grid"></div>
+      </div>
+    </section>
+
+    <section id="crops" class="section-pad section-tint"><div class="container"><div class="section-head reveal"><span class="section-label">Moroccan crops</span><h2 data-i18n="crops"></h2></div><div id="cropsGrid" class="cards-grid compact-grid"></div></div></section>
+    <section id="threats" class="section-pad"><div class="container"><div class="section-head reveal"><span class="section-label">Pests & diseases</span><h2 data-i18n="bioagressors"></h2></div><div class="threat-tabs"><button class="chip active" data-threat="all" data-i18n="all"></button><button class="chip" data-threat="ravageur">Ravageurs</button><button class="chip" data-threat="maladie">Maladies</button></div><div id="threatsGrid" class="cards-grid compact-grid"></div></div></section>
+    <section id="diagrams" class="section-pad section-tint"><div class="container"><div class="section-head reveal"><span class="section-label">HTML / CSS diagrams</span><h2 data-i18n="navDiagrams"></h2></div><div id="diagramsGrid" class="diagrams-grid"></div></div></section>
+    <section id="library" class="section-pad"><div class="container"><div class="section-head reveal"><span class="section-label">Resources</span><h2 data-i18n="resourceLibrary"></h2></div><div class="library-controls reveal"><input id="resourceSearch" class="search-input" type="search" /><select id="resourceCategory"></select></div><div id="resourcesGrid" class="resources-grid"></div></div></section>
+    <section id="faq" class="section-pad section-tint"><div class="container"><div class="section-head reveal"><span class="section-label">Support</span><h2 data-i18n="faq"></h2></div><div class="faq-grid"><details open><summary>Comment utiliser les modules ?</summary><p>Ouvrir un module, lire le cours, appliquer la méthode terrain, tester le quiz et marquer le module comme terminé.</p></details><details><summary>Est-ce utilisable pour LinkedIn ?</summary><p>Oui. Chaque module contient un angle LinkedIn prêt à transformer en publication professionnelle.</p></details><details><summary>Est-ce une recommandation pesticide directe ?</summary><p>Non. Le site est éducatif. Toute décision pesticide doit rester conforme à l’étiquette et à l’homologation ONSSA.</p></details><details><summary>Pourquoi trois langues ?</summary><p>Pour former, vulgariser et communiquer avec des profils techniques différents : français, anglais et arabe.</p></details></div></div></section>
+    <section id="contact" class="section-pad"><div class="container contact-card reveal"><div><span class="section-label" data-i18n="contact"></span><h2 data-i18n="profileTitle"></h2><p data-i18n="profileRole"></p><p data-i18n="profileSpec"></p></div><div class="portfolio-links"><a href="https://ilyasbout.github.io/PPP-COURSE/" target="_blank" rel="noopener">PPP Course</a><a href="https://ilyasbout.github.io/PhytoMaster/" target="_blank" rel="noopener">PhytoMaster</a><a href="https://ilyasbout.github.io/AgriNutri-Academy/" target="_blank" rel="noopener">AgriNutri Academy</a><a href="https://ilyasbout.github.io/La-Science-des-Semences/" target="_blank" rel="noopener">La Science des Semences</a></div></div></section>
+  </main>
+  <footer class="site-footer"><div class="container"><p>© 2026 IPM Academy V16 — Designed for Ilyas Boutamart.</p></div></footer>
+  <div class="modal" id="moduleModal" role="dialog" aria-modal="true" aria-hidden="true"><div class="modal-panel"><button id="modalClose" class="modal-close" aria-label="Close">×</button><div id="modalContent"></div></div></div>
+  <script src="script.js"></script>
+</body>
+</html>
